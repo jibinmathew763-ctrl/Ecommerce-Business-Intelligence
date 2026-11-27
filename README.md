@@ -1,8 +1,8 @@
-\# E-Commerce Business Intelligence and Sales Performance Analysis Using MySQL
+# E-Commerce Business Intelligence and Sales Performance Analysis Using MySQL
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,7 +14,7 @@ The main objective is to transform raw business data into meaningful insights us
 
 
 
-\## Objectives
+## Objectives
 
 
 
@@ -34,7 +34,7 @@ The main objective is to transform raw business data into meaningful insights us
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
@@ -46,7 +46,7 @@ The main objective is to transform raw business data into meaningful insights us
 
 
 
-\## Database Structure
+## Database Structure
 
 
 
@@ -68,7 +68,7 @@ The project contains six main tables:
 
 
 
-\## Project Dataset
+## Project Dataset
 
 
 
@@ -94,7 +94,7 @@ The project contains six main tables:
 
 
 
-\## SQL Concepts Used
+## SQL Concepts Used
 
 
 
@@ -122,7 +122,7 @@ The project contains six main tables:
 
 
 
-\## Business Analysis
+## Business Analysis
 
 
 
@@ -158,7 +158,7 @@ The project includes:
 
 
 
-\## SQL Views
+## SQL Views
 
 
 
@@ -172,7 +172,7 @@ Two reusable views were created:
 
 
 
-\## Project Folder Structure
+## Project Folder Structure
 
 
 
@@ -210,7 +210,7 @@ Ecommerce-Business-Intelligence/
 
 
 
-\## How to Run the Project
+## How to Run the Project
 
 
 
@@ -228,7 +228,7 @@ Ecommerce-Business-Intelligence/
 
 
 
-\## Project Outcome
+## Project Outcome
 
 
 
@@ -236,7 +236,7 @@ This project demonstrates practical SQL skills, relational database concepts, da
 
 
 
-\## Author
+## Author
 
 
 
