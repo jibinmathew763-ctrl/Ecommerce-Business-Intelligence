@@ -240,7 +240,7 @@ This project demonstrates practical SQL skills, relational database concepts, da
 
 
 
-**Jibin Mathew**
+**[Jibin Mathew](https://github.com/jibinmathew763-ctrl)**
 
 
 
