@@ -236,6 +236,37 @@ This project demonstrates practical SQL skills, relational database concepts, da
 
 
 
+
+
+
+## Project Screenshots
+
+
+
+### 1. Customer Analysis
+![Total Customers](Screenshots/total_customers.png)
+
+### 2. Order Analysis
+![Total Orders](Screenshots/total_orders.png)
+
+### 3. Payment Analysis
+![Payment Analysis](Screenshots/payment_analysis.png)
+
+### 4. Product Analysis
+![Top Products](Screenshots/top_products.png)
+
+### 5. Monthly Revenue Analysis
+![Monthly Revenue](Screenshots/monthly_revenue.png)
+
+### 6. Sales Details
+![Sales Details](Screenshots/sales_details.png)
+
+
+
+
+
+
+
 ## Author
 
 
