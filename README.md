@@ -269,7 +269,7 @@ This project demonstrates practical SQL skills, relational database concepts, da
 ![Total Customers](Screenshots/total_customers.png)
 
 ### 2. Order Analysis
-![Total Orders](Screenshots/total_orders.png)
+![Total Orders](Screenshots/order_count.png)
 
 ### 3. Payment Analysis
 ![Payment Analysis](Screenshots/payment_analysis.png)
