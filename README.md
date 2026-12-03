@@ -200,9 +200,9 @@ Two reusable views were created:
 
 
 
-\- `vw\_sales\_details`
+- `vw_sales_details`
 
-\- `vw\_monthly\_revenue`
+- `vw_monthly_revenue`
 
 
 
