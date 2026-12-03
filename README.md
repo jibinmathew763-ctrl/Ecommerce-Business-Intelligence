@@ -134,18 +134,19 @@ The project includes:
 
 \- State-wise Sales Analysis
 
-\- Average Order Value
+- Average Order Value
 
-\- Repeat Customer Analysis
+- Repeat Customer Analysis
 
-\- Order Status Analysis
+- Order Status Analysis
 
-\- Low Stock Product Analysis
+- Low Stock Product Analysis
 
-\- Gross Profit Analysis
+- Gross Profit Analysis
 
-\- Payment Method Analysis
+- Payment Method Analysis
 
+- Product Return Analysis
 
 
 
@@ -168,7 +169,6 @@ This project uses SQL to answer important business questions:
 ## Skills Demonstrated
 
 
-
 - Writing SQL queries for business analysis
 - Data filtering and sorting
 - Data aggregation using GROUP BY
@@ -176,6 +176,7 @@ This project uses SQL to answer important business questions:
 - Creating reusable SQL views
 - Analyzing sales and customer behaviour
 - Extracting business insights from structured data
+
 \- Product Return Analysis
 
 
