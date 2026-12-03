@@ -73,21 +73,13 @@ The project contains six main tables:
 
 
 | Table | Records |
-
 |---|---:|
-
 | Customers | 20 |
-
 | Products | 15 |
-
 | Orders | 30 |
-
-| Order\_Items | 45 |
-
+| Order_Items | 45 |
 | Payments | 30 |
-
 | Returns | 5 |
-
 
 
 \*Note: This project uses a sample dataset created for learning and portfolio purposes.\*
