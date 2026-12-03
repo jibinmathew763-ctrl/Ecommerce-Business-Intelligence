@@ -211,37 +211,25 @@ Two reusable views were created:
 
 
 ```text
-
 Ecommerce-Business-Intelligence/
-
-│
-
-├── database/
-
-│   └── ecommerce\_business\_analysis.sql
-
-│
-
+├── Screenshots/
+│   ├── monthly_revenue.png
+│   ├── payment_analysis.png
+│   ├── sales_details.png
+│   ├── top_products.png
+│   ├── total_customers.png
+│   └── total_orders.png
 ├── analysis/
-
-│   └── basic\_and\_sales\_analysis.sql
-
-│
-
+│   └── basic_and_sales_analysis.sql
+├── database/
+│   └── ecommerce_business_analysis.sql
 ├── views/
-
-│   └── business\_analysis\_views.sql
-
-│
-
-├── documentation/
-
-│
-
+│   └── business_analysis_views.sql
+├── .gitattributes
 └── README.md
 
-```
 
+```
 
 
 ## How to Run the Project
