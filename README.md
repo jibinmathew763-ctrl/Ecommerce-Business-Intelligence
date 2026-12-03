@@ -154,7 +154,41 @@ The project includes:
 
 \- Payment Method Analysis
 
+
+
+
+## Key Business Questions Answered
+
+
+
+This project uses SQL to answer important business questions:
+
+- Which products generate the highest revenue?
+- What is the monthly revenue trend?
+- Who are the top-spending customers?
+- Which product categories perform best?
+- Which payment methods are most popular?
+- What is the average order value?
+- Which products have the highest return rates?
+
+
+
+## Skills Demonstrated
+
+
+
+- Writing SQL queries for business analysis
+- Data filtering and sorting
+- Data aggregation using GROUP BY
+- Joining multiple relational tables
+- Creating reusable SQL views
+- Analyzing sales and customer behaviour
+- Extracting business insights from structured data
 \- Product Return Analysis
+
+
+
+
 
 
 
@@ -260,8 +294,6 @@ This project demonstrates practical SQL skills, relational database concepts, da
 
 ### 6. Sales Details
 ![Sales Details](Screenshots/sales_details.png)
-
-
 
 
 
